@@ -21,3 +21,17 @@ Le projet utilise deux fichiers CSV :
 - Licence Ouverte 2.0
 
 Les deux fichiers CSV doivent être copiés dans le dossier `data` du projet.
+
+## Installer
+
+```powershell
+uv venv
+uv pip install -r requirements.txt
+uv run python main.py
+```
+
+## Lancer
+
+```powershell
+uv run python main.py
+```
