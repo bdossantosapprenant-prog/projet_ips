@@ -35,3 +35,14 @@ uv run python main.py
 ```powershell
 uv run python main.py
 ```
+
+## Résultats
+
+```csv
+niveau,etablissements,ips_moyen,ips_min,ips_max
+collèges,173,110.8,69.1,154.1
+lycees,115,112.1,69.6,153.3
+```
+
+les lycées présentent un IPS moyen légèrement supérieur à celui des collèges (112,1 contre 110,8), soit un écart de 1,3 point. Les profils sociaux moyens des élèves des deux niveaux sont donc relativement proches, avec un IPS légèrement plus élevé dans les lycées.
+
